@@ -1,6 +1,6 @@
 ## Interface: 30300
 ## Title: MinimapIconFix
-## Notes: Minimap icon library.
+## Notes: |@Version: 1@|Minimap icon library.
 ## Version: 57
 
 Libs\LibStub\LibStub.lua
