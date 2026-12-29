@@ -1,4 +1,5 @@
-## Interface: 30300
+## Interface: 50400
+## Author: Sirus
 ## Title: MinimapIconFix
 ## Notes: |@Version: 1@|Minimap icon library.
 ## Version: 57
