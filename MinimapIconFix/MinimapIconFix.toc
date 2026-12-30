@@ -1,7 +1,8 @@
 ## Interface: 50400
+## X-SIRUS-VERSION: 1
 ## Author: Sirus
 ## Title: MinimapIconFix
-## Notes: |@Version: 1@|Minimap icon library.
+## Notes: Minimap icon library.
 ## Version: 57
 
 Libs\LibStub\LibStub.lua
